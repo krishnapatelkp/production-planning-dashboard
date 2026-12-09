@@ -1,5 +1,8 @@
 # ProdPlan — Shop-Floor Production Planning & Efficiency Dashboard
 
+🔗 **Live Demo:** [https://vercel.app](https://production-planning-dashboard.vercel.app/)  
+*(Note: Hosted on Render's free tier—please allow ~30 seconds for the backend server to wake up on the initial login request.)*
+
 A full-stack Manufacturing Execution & Production Planning Dashboard built with **React**, **Node.js**, **Express**, and **PostgreSQL**. Engineered from real-world manufacturing operations experience to digitize machine-wise daily scheduling, part dimension specifications, shift output logging, and efficiency/yield reporting.
 
 ## Key Features
